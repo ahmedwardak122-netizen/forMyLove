@@ -237,9 +237,9 @@ document.getElementById("specialCard").addEventListener("click", () => {
   showPage("specialPage");
 });
 
-document.getElementById("finallyBtn").addEventListener("click", () => {
-  showPage("videoPage");
-});
+// document.getElementById("videoBackBtn").addEventListener("click", () => {
+//   showPage("videoPage");
+// });
 
 document.getElementById("SpecialBackBtn").addEventListener("click", () => {
   showPage("lovePage");
@@ -971,17 +971,48 @@ document.getElementById("galleryBackBtn").addEventListener("click", () => {
 
 /* --------------- VIDEO -------------- */
 
-const loveVideo = document.getElementById("loveVideo");
+const videos = [
+  {
+    src: "images/video1.mp4",
+    date: "October 21, 2026",
+  },
+  {
+    src: "images/video2.mp4",
+    date: "November 1, 2026",
+  },
+  {
+    src: "images/video3.mp4",
+    date: "November 5, 2026",
+  },
+  {
+    src: "images/video4.mp4",
+    date: "November 15, 2026",
+  },
+];
 
-if (loveVideo) {
-  loveVideo.addEventListener("loadeddata", () => {
-    console.log("Video loaded successfully!");
-  });
+const videosContainer = document.getElementById("videosContainer");
 
-  loveVideo.addEventListener("error", () => {
-    console.error("Video could not be loaded!");
-  });
-}
+videos.forEach((video) => {
+  const videoItem = document.createElement("div");
+  videoItem.className = "video-item";
+
+  videoItem.innerHTML = `
+    <video controls playsinline preload="metadata">
+      <source src="${video.src}" type="video/mp4">
+    </video>
+
+    <p>${video.date}</p>
+  `;
+
+  videosContainer.appendChild(videoItem);
+});
+
+document.getElementById("finallyBtn").addEventListener("click", () => {
+  showPage("videoPage");
+});
+document.getElementById("videoBackBtn").addEventListener("click", () => {
+  showPage("giftsPage");
+});
 
 /* -----------------IMAGE FALLBACK --------------- */
 
