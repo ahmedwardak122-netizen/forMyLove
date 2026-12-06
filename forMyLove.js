@@ -237,6 +237,10 @@ document.getElementById("specialCard").addEventListener("click", () => {
   showPage("specialPage");
 });
 
+document.getElementById("bMemoriesCard").addEventListener("click", () => {
+  showPage("bMemoriesPage");
+});
+
 // document.getElementById("videoBackBtn").addEventListener("click", () => {
 //   showPage("videoPage");
 // });
@@ -973,19 +977,23 @@ document.getElementById("galleryBackBtn").addEventListener("click", () => {
 
 const videos = [
   {
-    src: "images/video1.mp4",
+    src: "images/video-1.mp4",
     date: "October 21, 2026",
   },
   {
-    src: "images/video2.mp4",
+    src: "images/video-2.mp4",
     date: "November 1, 2026",
   },
   {
-    src: "images/video3.mp4",
+    src: "images/video-3.mp4",
     date: "November 5, 2026",
   },
   {
-    src: "images/video4.mp4",
+    src: "images/video-4.mp4",
+    date: "November 15, 2026",
+  },
+  {
+    src: "images/video-11.mp4",
     date: "November 15, 2026",
   },
 ];
@@ -1007,11 +1015,40 @@ videos.forEach((video) => {
   videosContainer.appendChild(videoItem);
 });
 
-document.getElementById("finallyBtn").addEventListener("click", () => {
+// stops the previous video when new video is played
+const allVideos = videosContainer.querySelectorAll("video");
+
+allVideos.forEach((currentVideo) => {
+  currentVideo.addEventListener("play", () => {
+    allVideos.forEach((otherVideo) => {
+      if (otherVideo !== currentVideo) {
+        otherVideo.pause();
+      }
+    });
+  });
+});
+
+// Stop videos when leaving or exiting the page
+// window.addEventListener("pagehide", () => {
+//   allVideos.forEach((video) => {
+//     video.pause();
+//     video.currentTime = 0;
+//   });
+// });
+
+const videoBackBtn = document.getElementById("videoBackBtn");
+videoBackBtn.addEventListener("click", () => {
+  allVideos.forEach((video) => {
+    video.pause();
+    video.currentTime = 0;
+  });
+});
+
+document.getElementById("videosCard").addEventListener("click", () => {
   showPage("videoPage");
 });
 document.getElementById("videoBackBtn").addEventListener("click", () => {
-  showPage("giftsPage");
+  showPage("bMemoriesPage");
 });
 
 /* -----------------IMAGE FALLBACK --------------- */

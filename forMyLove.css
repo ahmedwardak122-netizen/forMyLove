@@ -228,7 +228,7 @@
 
 .gift-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   gap: 26px;
   margin-top: 10px;
   margin-bottom: 20px;
@@ -324,6 +324,7 @@
 .letter-paper p {
   margin-bottom: 16px;
 }
+
 .gallery-card h1 {
   margin-top: 30px;
   font-size: 42px;
@@ -511,6 +512,18 @@
   justify-content: space-between;
 }
 
+/* ============
+
+   Our beautiful Memories stylings
+
+   ============ */
+.memories-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 26px;
+  margin-top: 10px;
+  margin-bottom: 20px;
+}
 /* -----------------
 -------------------
    video section
