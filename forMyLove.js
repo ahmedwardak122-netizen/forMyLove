@@ -191,8 +191,6 @@ function showPage(id) {
 // ----------------Proposal----------------
 
 const calendarPage = document.getElementById("calendarPage");
-const yesBtn = document.getElementById("yesBtn");
-const noBtn = document.getElementById("noBtn");
 const proposalMessage = document.getElementById("proposalMessage");
 const calendarBackBtn = document.getElementById("calendarBackBtn");
 const lovePageBackBtn = document.getElementById("lovePageBackBtn");
@@ -255,6 +253,14 @@ document.getElementById("surpriseBtn").addEventListener("click", () => {
 
 document.getElementById("surpriseBackBtn").addEventListener("click", () => {
   showPage("specialPage");
+});
+
+document.getElementById("picturesCard").addEventListener("click", () => {
+  showPage("ourLovePage");
+});
+
+document.getElementById("ourLoveBackBtn").addEventListener("click", () => {
+  showPage("bMemoriesPage");
 });
 
 // --------------- QUIZ ------------------
@@ -618,243 +624,243 @@ document.getElementById("galleryBackBtn").addEventListener("click", () => {
 
 const specialImages = [
   {
-    src: "images/na1.jpg",
+    src: "ourPhotos/na-01.jpg",
     caption: "My JANN ❤️",
     title: "A Special Memory",
     message:
       "Every moment with you becomes a beautiful memory that I want to keep forever. ❤️",
   },
   {
-    src: "images/img.jpg",
+    src: "ourPhotos/img.jpg",
     caption: "N❤️A",
     title: "You Make Me Happy",
     message:
       "Your presence makes even the simplest days feel special. Never forget how much you mean to me. 💗",
   },
   {
-    src: "images/na2.jpg",
+    src: "ourPhotos/na-02.jpg",
     caption: "🙂",
     title: "A",
     message: "hhhhhhh",
   },
   {
-    src: "images/img3.jpg",
+    src: "ourPhotos/img-03.jpg",
     caption: "A❤️N",
     title: "A N",
     message: "AN forever",
   },
   {
-    src: "images/img1.jpg",
+    src: "ourPhotos/img-01.jpg",
     caption: "//\\//",
     title: "Something Special",
     message:
       "Among all the beautiful things in this world, you will always be one of my favorites. 🌷",
   },
   {
-    src: "images/na3.jpg",
+    src: "ourPhotos/na-03.jpg",
     caption: "My Favorite Person",
     title: "One More Reason",
     message:
       "I don't need a special occasion to appreciate you. Every day is a reason to celebrate you. ❤️",
   },
   {
-    src: "images/na4.jpg",
+    src: "ourPhotos/na-04.jpg",
     caption: "😊",
     title: "Ahmad",
     message: "what are you looking for?",
   },
   {
-    src: "images/img2.jpg",
+    src: "ourPhotos/img-02.jpg",
     caption: "//\\",
     title: "A",
     message: "Aaaaaaaaaaaaaa",
   },
   {
-    src: "images/na5.jpg",
+    src: "ourPhotos/na-05.jpg",
     caption: "Forever Love",
     title: "My Forever ❤️",
     message:
       "Out of all the blessings Allah has given me, You are my favorite.",
   },
   {
-    src: "images/na6.jpg",
+    src: "ourPhotos/na-06.jpg",
     caption: "My Lady",
     title: "My Beautiful World 🌍",
     message:
       "You make my little world brighter just by being part of it. Everything feels a little more beautiful with you.",
   },
   {
-    src: "images/na7.jpg",
+    src: "ourPhotos/na-07.jpg",
     caption: "😎",
     title: "Ahmad",
     message: "What?",
   },
   {
-    src: "images/na8.jpg",
+    src: "ourPhotos/na-08.jpg",
     caption: "My Happiness",
     title: "My Forever Smile 😊",
     message:
       "Even on ordinary days, the thought of you gives me a reason to smile. You are one of my happiest thoughts.",
   },
   {
-    src: "images/na9.jpg",
+    src: "ourPhotos/na-09.jpg",
     caption: "Always You",
     title: "A Piece of My Heart 💗",
     message:
       "You hold a special place in my heart, a place that no one else could ever fill.",
   },
   {
-    src: "images/na10.jpg",
+    src: "ourPhotos/na-10.jpg",
     caption: "We Together",
     title: "My Sweetest Dream 🌙",
     message:
       "Sometimes the most beautiful dreams are the ones we get to experience while we are awake. You are one of mine.",
   },
   {
-    src: "images/na11.jpg",
+    src: "ourPhotos/na-11.jpg",
     caption: "One Team😎",
     title: "My Happiness 🥰",
     message:
       "You don't have to do anything extraordinary to make me happy. Your presence alone means so much.",
   },
   {
-    src: "images/na12.jpg",
+    src: "ourPhotos/na-12.jpg",
     caption: "Made for Each Other",
     title: "My Little Sunshine ☀️",
     message:
       "You bring warmth into my days and make even the simplest moments feel special.",
   },
   {
-    src: "images/na13.jpg",
+    src: "ourPhotos/na-13.jpg",
     caption: "A",
     title: "One More Reason",
     message:
       "I don't need a special occasion to appreciate you. Every day is a reason to celebrate you. ❤️",
   },
   {
-    src: "images/na14.jpg",
+    src: "ourPhotos/na-14.jpg",
     caption: "Qalbi❤️",
     title: "Every Moment With You 🌸",
     message:
       "I wish I could pause time during our happiest moments and keep those memories forever.",
   },
   {
-    src: "images/na15.jpg",
+    src: "ourPhotos/na-15.jpg",
     caption: "A",
     title: "A",
     message: "Ahmad ullah",
   },
   {
-    src: "images/na16.jpg",
+    src: "ourPhotos/na-16.jpg",
     caption: "Hayathi",
     title: "My Beautiful Chapter 📖",
     message:
       "If my life were a book, I would make sure your chapter was written with the most beautiful words.",
   },
   {
-    src: "images/na17.jpg",
+    src: "ourPhotos/na-17.jpg",
     caption: "Rouhi",
     title: "You Are Special ✨",
     message:
       "There are millions of people in this world, but there is only one you, and that makes you extraordinary to me.",
   },
   {
-    src: "images/na18.jpg",
+    src: "ourPhotos/na-18.jpg",
     caption: "Habibti",
     title: "My Sweetest Thought 💭",
     message:
       "No matter how busy my day gets, there is always a little space in my thoughts reserved for you.",
   },
   {
-    src: "images/na19.jpg",
+    src: "ourPhotos/na-19.jpg",
     caption: "A",
     title: "Just A",
     message: "Hhhhhhhhhhhhhhhh",
   },
   {
-    src: "images/na20.jpg",
+    src: "ourPhotos/na-20.jpg",
     caption: "My Peace🕊️",
     title: "My Peace 🕊️",
     message:
       "In a world full of noise and chaos, your presence brings a kind of happiness that feels peaceful and beautiful.",
   },
   {
-    src: "images/na21.jpg",
+    src: "ourPhotos/na-21.jpg",
     caption: "My Spoozhmai",
     title: "My Favorite Hello 💕",
     message:
       "Among all the conversations in the world, yours are the ones I never get tired of having.",
   },
   {
-    src: "images/na22.jpg",
+    src: "ourPhotos/na-22.jpg",
     caption: "Gorgeous",
     title: "A Thousand Memories 📸",
     message:
       "Every picture tells a story, but the memories behind these pictures mean more than words could ever explain.",
   },
   {
-    src: "images/na23.jpg",
+    src: "ourPhotos/na-23.jpg",
     caption: "A",
     title: "A",
     message: "Ahmad",
   },
   {
-    src: "images/na24.jpg",
+    src: "ourPhotos/na-24.jpg",
     caption: "SweetHeart💖",
     title: "My Precious Treasure 💎",
     message:
       "I don't need a perfect world. I just appreciate the beautiful moments and memories that make life meaningful.",
   },
   {
-    src: "images/na25.jpg",
+    src: "ourPhotos/na-25.jpg",
     caption: "Stunning",
     title: "Always in My Thoughts 💌",
     message:
       "Distance, time, and busy days cannot change how much you mean to me.",
   },
   {
-    src: "images/na26.jpg",
+    src: "ourPhotos/na-26.jpg",
     caption: "A",
     title: "A",
     message: "Aaaaaaaaaaaaaaaaaaaa",
   },
   {
-    src: "images/na27.jpg",
+    src: "ourPhotos/na-27.jpg",
     caption: "One in Billions",
     title: "My Favorite Story 🦋",
     message:
       "Every little conversation, every laugh, and every shared moment becomes another beautiful part of our story.",
   },
   {
-    src: "images/na28.jpg",
+    src: "ourPhotos/na-28.jpg",
     caption: "My Heart❤️",
     title: "My Reason to Smile 💖",
     message:
       "You have this wonderful way of turning an ordinary moment into something I want to remember forever.",
   },
   {
-    src: "images/na29.jpg",
+    src: "ourPhotos/na-29.jpg",
     caption: "A for N",
     title: "Just You and Me 🌷",
     message:
       "Sometimes the simplest moments become the most unforgettable ones when they are shared with someone special.",
   },
   {
-    src: "images/na30.jpg",
+    src: "ourPhotos/na-30.jpg",
     caption: "N for A",
     title: "A Love Without Limits ♾️",
     message:
       "Words may have limits, but the appreciation I have for you is something I could never fully put into words.",
   },
   {
-    src: "images/na31.jpg",
+    src: "ourPhotos/na-31.jpg",
     caption: "A's Favorite Person",
     title: "Always My Special One 💍",
     message:
       "If I had to describe what makes someone truly special, I wouldn't need a thousand words. I would simply think of you.",
   },
   {
-    src: "images/na32.jpg",
+    src: "ourPhotos/na-32.jpg",
     caption: "N's Favorite Person",
     title: "My Beautiful Tomorrow 🌅",
     message:
@@ -982,19 +988,19 @@ const videos = [
   },
   {
     src: "images/video-2.mp4",
-    date: "November 1, 2026",
+    date: "December 6, 2026",
   },
   {
     src: "images/video-3.mp4",
-    date: "November 5, 2026",
+    date: "December 6, 2026",
   },
   {
     src: "images/video-4.mp4",
-    date: "November 15, 2026",
+    date: "November 22, 2026",
   },
   {
     src: "images/video-11.mp4",
-    date: "November 15, 2026",
+    date: "December 5, 2026",
   },
 ];
 
@@ -1049,6 +1055,10 @@ document.getElementById("videosCard").addEventListener("click", () => {
 });
 document.getElementById("videoBackBtn").addEventListener("click", () => {
   showPage("bMemoriesPage");
+});
+
+document.getElementById("bMemoriesBackBtn").addEventListener("click", () => {
+  showPage("giftsPage");
 });
 
 /* -----------------IMAGE FALLBACK --------------- */
@@ -1199,8 +1209,262 @@ nextMonth.addEventListener("click", () => {
 
 displayCalendar();
 
-// JS for IMAGES Gallery
+/* ===================
+======================
+
+JS for IMAGES Gallery
+
+======================
+====================  */
+
 const gallery = document.querySelector(".imgs-gallery");
+
+// Store your images here
+const galleryImageData = [
+  {
+    src: "herGallery/img.jpg",
+    alt: "Beautiful Memory ❤️",
+  },
+  {
+    src: "herGallery/img-01.jpg",
+    alt: "Special Moment 💕",
+  },
+  {
+    src: "herGallery/img-02.jpg",
+    alt: "Our Memories 🥰",
+  },
+  {
+    src: "herGallery/img-03.jpg",
+    alt: "Forever Together ❤️",
+  },
+  {
+    src: "herGallery/img-04.jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img-05.jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img-06.jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img-07.jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img-08.jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img-09.jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img-010.jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img-11.jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img-12.jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img-13.jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img-14.jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img-15.jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img-16.jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img-17.jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img-18.jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img-19.jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img-20.jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img-21.jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img-22.jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img-23.jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img-24.jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img-25.jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img-26.jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img-27.jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img-28.jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img-29.jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img-30.jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img-31.jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img-32.jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img-33.jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img-34.jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img-35.jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img-36.jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img-37.jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img-38.jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img-39.jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img-40.jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img-41.jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img-42.jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img-43.jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img-44.jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img-45.jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img-46.jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img-47.jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img-48.jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img-49.jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img-50.jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img-51.jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img-52.jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img-53.jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img-54.jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img-55.jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img-56.jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img-57.jpg",
+    alt: "A Special Day 💖",
+  },
+];
+
+// Generate gallery images
+gallery.innerHTML = galleryImageData
+  .map(
+    (image) => `
+      <div class="gallery-item">
+        <img src="${image.src}" alt="${image.alt}" loading="lazy">
+      </div>
+    `,
+  )
+  .join("");
 
 const galleryImages = Array.from(gallery.querySelectorAll(".gallery-item img"));
 
@@ -1356,3 +1620,215 @@ lightbox.addEventListener(
   },
   { passive: true },
 );
+
+// for keyboard backspace
+document.addEventListener("keydown", (event) => {
+  if (
+    event.key === "Backspace" &&
+    !["INPUT", "TEXTAREA"].includes(document.activeElement.tagName) &&
+    !document.activeElement.isContentEditable
+  ) {
+    event.preventDefault();
+
+    const activePage = document.querySelector(".page.active");
+    const backButton = activePage?.querySelector(".back-btn");
+
+    backButton?.click();
+  }
+});
+
+/* =================================
+   Love Quotes about her
+================================= */
+
+// OUR LOVE IMAGES
+
+const loveImages = [
+  {
+    src: "ourImages/pic-01.webp",
+    date: "October 21, 2026",
+  },
+  {
+    src: "ourImages/pic-02.webp",
+    date: "November 1, 2026",
+  },
+  {
+    src: "ourImages/pic-03.webp",
+    date: "November 5, 2026",
+  },
+  {
+    src: "ourImages/pic-04.webp",
+    date: "November 15, 2026",
+  },
+  {
+    src: "ourImages/pic-05.webp",
+    date: "November 15, 2026",
+  },
+  {
+    src: "ourImages/pic-06.webp",
+    date: "November 15, 2026",
+  },
+  {
+    src: "ourImages/pic-07.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "ourImages/pic-08.png",
+    date: "November 15, 2026",
+  },
+  {
+    src: "ourImages/pic-09.webp",
+    date: "November 15, 2026",
+  },
+  {
+    src: "ourImages/pic-10.png",
+    date: "November 15, 2026",
+  },
+  {
+    src: "ourImages/pic-11.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "ourImages/pic-12.webp",
+    date: "November 15, 2026",
+  },
+  {
+    src: "ourImages/pic-13.jpg",
+    date: "November 15, 2026",
+  },
+];
+
+// HTML ELEMENTS
+
+const ourLoveImages = document.querySelector(".ourLoveImages");
+
+const imageViewer = document.getElementById("imageViewer");
+const fullscreenImage = document.getElementById("fullscreenImage");
+const fullscreenDate = document.getElementById("fullscreenDate");
+
+const viewerExit = document.getElementById("viewerExit");
+const viewerPrev = document.getElementById("viewerPrev");
+const viewerNext = document.getElementById("viewerNext");
+
+let currentImageIndex = 0;
+
+// DISPLAY IMAGES
+
+function displayLoveImages() {
+  ourLoveImages.innerHTML = "";
+
+  loveImages.forEach((image, index) => {
+    const card = document.createElement("div");
+
+    card.className = "love-image-card";
+
+    const img = document.createElement("img");
+    img.src = image.src;
+    img.alt = "";
+    img.loading = "lazy";
+
+    const date = document.createElement("div");
+    date.className = "image-date";
+    date.textContent = image.date;
+
+    card.append(img, date);
+
+    card.addEventListener("click", () => {
+      openFullscreen(index);
+    });
+
+    ourLoveImages.appendChild(card);
+  });
+}
+
+displayLoveImages();
+
+// OPEN FULLSCREEN
+
+function openFullscreen(index) {
+  currentImageIndex = index;
+
+  updateFullscreenImage();
+
+  imageViewer.classList.add("active");
+  document.body.style.overflow = "hidden";
+}
+
+// UPDATE FULLSCREEN IMAGE
+
+function updateFullscreenImage() {
+  const image = loveImages[currentImageIndex];
+
+  fullscreenImage.src = image.src;
+  fullscreenDate.textContent = image.date;
+}
+
+// NEXT IMAGE
+
+function nextImage() {
+  currentImageIndex++;
+
+  if (currentImageIndex >= loveImages.length) {
+    currentImageIndex = 0;
+  }
+
+  updateFullscreenImage();
+}
+
+// PREVIOUS IMAGE
+
+function previousImage() {
+  currentImageIndex--;
+
+  if (currentImageIndex < 0) {
+    currentImageIndex = loveImages.length - 1;
+  }
+
+  updateFullscreenImage();
+}
+
+// EXIT FULLSCREEN
+
+function closeFullscreen() {
+  imageViewer.classList.remove("active");
+  document.body.style.overflow = "";
+  fullscreenImage.src = "";
+}
+
+// BUTTON EVENTS
+
+viewerNext.addEventListener("click", nextImage);
+
+viewerPrev.addEventListener("click", previousImage);
+
+viewerExit.addEventListener("click", closeFullscreen);
+
+// KEYBOARD CONTROLS
+
+document.addEventListener("keydown", (event) => {
+  if (!imageViewer.classList.contains("active")) return;
+
+  if (event.key === "ArrowRight") {
+    nextImage();
+  }
+
+  if (event.key === "ArrowLeft") {
+    previousImage();
+  }
+
+  if (event.key === "Escape") {
+    closeFullscreen();
+  }
+});
+
+// CLOSE WHEN CLICKING OUTSIDE IMAGE
+
+imageViewer.addEventListener("click", (event) => {
+  if (event.target === imageViewer) {
+    closeFullscreen();
+  }
+});
+
+/* =================================
+   OUR ISLAMIC SECTION
+================================= */

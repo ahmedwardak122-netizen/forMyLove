@@ -125,7 +125,9 @@
         </div>
 
         <div class="calendar-btn-row">
-          <button class="btn yes-btn" id="calendarBackBtn">Back</button>
+          <button class="btn yes-btn back-btn" id="calendarBackBtn">
+            Back
+          </button>
           <button class="btn yes-btn" id="yesBtn">Come Forward</button>
         </div>
       </section>
@@ -134,7 +136,7 @@
       <section class="page" id="lovePage">
         <div class="card love-page">
           <div class="top-image-wrap">
-            <img src="images/iLoveYou.gif" alt="" />
+            <img src="ourPhotos/iLoveYou.gif" alt="" />
           </div>
 
           <h1>I Love You NAJWA❤️</h1>
@@ -144,7 +146,9 @@
           </p>
 
           <div class="btn-box">
-            <button class="btn yes-btn" id="lovePageBackBtn">Back</button>
+            <button class="btn yes-btn back-btn" id="lovePageBackBtn">
+              Back
+            </button>
             <button class="btn primary-btn" id="seeGiftsBtn">
               SEE MY GIFTS
             </button>
@@ -159,32 +163,38 @@
 
           <div class="gift-grid">
             <button class="gift-card" id="quizCard">
-              <img class="gif-images" src="images/thanks-love-gIF.gif" alt="" />
+              <img
+                class="gif-images"
+                src="ourPhotos/thanks-love-gIF.gif"
+                alt=""
+              />
               <h3>LOVE QUIZ</h3>
             </button>
 
             <button class="gift-card" id="letterCard">
               <img
                 class="gif-images"
-                src="images/Long Distance Love GIF by Chibird.gif"
+                src="ourPhotos/Long Distance Love GIF by Chibird.gif"
                 alt=""
               />
               <h3>Letter</h3>
             </button>
 
             <button class="gift-card" id="specialCard">
-              <img class="gif-images" src="images/gif.gif" alt="" />
+              <img class="gif-images" src="ourPhotos/gif.gif" alt="" />
               <h3>Something Special</h3>
             </button>
 
             <button class="gift-card" id="bMemoriesCard">
-              <img class="gif-images" src="images/gif.gif" alt="" />
+              <img class="gif-images" src="ourPhotos/gif.gif" alt="" />
               <h3>Our Beautiful Memories</h3>
             </button>
           </div>
 
           <div class="gifts-btn-box">
-            <button class="btn yes-btn" id="SpecialBackBtn">Back</button>
+            <button class="btn yes-btn back-btn" id="SpecialBackBtn">
+              Back
+            </button>
             <button class="btn primary-btn" id="finallyBtn">FINALLY</button>
             <button id="changePasswordBtn" class="btn primary-btn">
               🔐 CHANGE PASSWORD
@@ -210,7 +220,7 @@
             <p class="score" id="scoreText"></p>
           </div>
 
-          <button class="btn back-btn" id="quizBackBtn">BACK</button>
+          <button class="btn back-btn back-btn" id="quizBackBtn">BACK</button>
         </div>
       </section>
 
@@ -241,34 +251,15 @@
           <div class="gallery-grid" id="galleryGrid"></div>
 
           <div class="special-btn-row">
-            <button class="btn primary-btn" id="galleryBackBtn">BACK</button>
+            <button class="btn primary-btn back-btn" id="galleryBackBtn">
+              BACK
+            </button>
             <button class="btn primary-btn" id="surpriseBtn">For You</button>
           </div>
         </div>
       </section>
 
       <!-- page 7 -->
-      <section class="page" id="bMemoriesPage">
-        <div class="memories-grid">
-          <button class="gift-card" id="islamicCard">
-            <img class="gif-images" src="images/gif.gif" alt="" />
-            <h3>Islamic</h3>
-          </button>
-
-          <button class="gift-card" id="videosCard">
-            <img class="gif-images" src="images/gif.gif" alt="" />
-            <h3>Videos</h3>
-          </button>
-
-          <button class="gift-card" id="picturesCard">
-            <img class="gif-images" src="images/gif.gif" alt="" />
-            <h3>Pictures</h3>
-          </button>
-        </div>
-      </section>
-
-      <!-- page 8 -->
-
       <section class="page" id="videoPage">
         <div class="card video-card">
           <h1>Our Beautiful Memories ❤️</h1>
@@ -279,190 +270,73 @@
         </div>
       </section>
 
+      <!-- page 8 -->
+
+      <section class="page" id="ourLovePage">
+        <div class="love-images-container">
+          <h1>Our love images</h1>
+
+          <div class="ourLoveImages"></div>
+
+          <button class="btn primary-btn back-btn" id="ourLoveBackBtn">
+            Back
+          </button>
+        </div>
+      </section>
+
+      <!-- Fullscreen Image Viewer -->
+      <div class="image-viewer" id="imageViewer">
+        <button class="viewer-exit" id="viewerExit">&times;</button>
+
+        <button class="viewer-prev" id="viewerPrev">&#10094;</button>
+
+        <div class="viewer-content">
+          <img id="fullscreenImage" src="" alt="" />
+          <p id="fullscreenDate"></p>
+        </div>
+
+        <button class="viewer-next" id="viewerNext">&#10095;</button>
+      </div>
+
+      <!-- page 9 -->
+      <section class="page" id="bMemoriesPage">
+        <!-- <button class="gift-card" id="islamicCard">
+            <img class="gif-images" src="images/gif.gif" alt="" />
+            <h3>Islamic</h3>
+          </button> -->
+
+        <div class="memories-grid">
+          <button class="gift-card" id="picturesCard">
+            <img class="gif-images" src="ourPhotos/gif.gif" alt="" />
+            <h3>Pictures</h3>
+          </button>
+
+          <button class="gift-card" id="videosCard">
+            <img class="gif-images" src="ourPhotos/gif.gif" alt="" />
+            <h3>Videos</h3>
+          </button>
+        </div>
+
+        <div>
+          <button class="btn primary-btn back-btn" id="bMemoriesBackBtn">
+            Back
+          </button>
+        </div>
+      </section>
+
+      <!-- page 8 -->
+
       <!-- IMAGE Gallery Page -->
 
       <section class="page" id="galleryPage">
         <div class="card gallery-container" id="imgsGallery">
           <h1>Collection of Your Photography❤️</h1>
 
-          <div class="imgs-gallery">
-            <div class="gallery-item item-1">
-              <img src="herGallery/img.jpg" alt="" />
-            </div>
-            <div class="gallery-item item-1">
-              <img src="herGallery/img1.jpg" alt="" />
-            </div>
-            <div class="gallery-item item-2">
-              <img src="herGallery/img19.jpg" alt="" />
-            </div>
-            <div class="gallery-item item-3">
-              <img src="herGallery/img2.jpg" alt="" />
-            </div>
-            <div class="gallery-item item-4">
-              <img src="herGallery/img4.jpg" alt="" />
-            </div>
-            <div class="gallery-item item-5">
-              <img src="herGallery/img5.jpg" alt="" />
-            </div>
-            <div class="gallery-item item-6">
-              <img src="herGallery/img6.jpg" alt="" />
-            </div>
-            <div class="gallery-item item-7">
-              <img src="herGallery/img7.jpg" alt="" />
-            </div>
-            <div class="gallery-item item-8">
-              <img src="herGallery/img8.jpg" alt="" />
-            </div>
-            <div class="gallery-item item-9">
-              <img src="herGallery/img9.jpg" alt="" />
-            </div>
-            <div class="gallery-item item-10">
-              <img src="herGallery/img10.jpg" alt="" />
-            </div>
-            <div class="gallery-item item-8">
-              <img src="herGallery/img11.jpg" alt="" />
-            </div>
-            <div class="gallery-item item-8">
-              <img src="herGallery/img12.jpg" alt="" />
-            </div>
-            <div class="gallery-item item-8">
-              <img src="herGallery/img13.jpg" alt="" />
-            </div>
-            <div class="gallery-item item-8">
-              <img src="herGallery/img14.jpg" alt="" />
-            </div>
-            <div class="gallery-item item-8">
-              <img src="herGallery/img15.jpg" alt="" />
-            </div>
-            <div class="gallery-item item-8">
-              <img src="herGallery/img16.jpg" alt="" />
-            </div>
-            <div class="gallery-item item-8">
-              <img src="herGallery/img17.jpg" alt="" />
-            </div>
-            <div class="gallery-item item-8">
-              <img src="herGallery/img18.jpg" alt="" />
-            </div>
-            <div class="gallery-item item-8">
-              <img src="herGallery/img3.jpg" alt="" />
-            </div>
-            <div class="gallery-item item-8">
-              <img src="herGallery/img20.jpg" alt="" />
-            </div>
-            <div class="gallery-item item-8">
-              <img src="herGallery/img21.jpg" alt="" />
-            </div>
-            <div class="gallery-item item-8">
-              <img src="herGallery/img22.jpg" alt="" />
-            </div>
-            <div class="gallery-item item-8">
-              <img src="herGallery/img23.jpg" alt="" />
-            </div>
-            <div class="gallery-item item-8">
-              <img src="herGallery/img24.jpg" alt="" />
-            </div>
-            <div class="gallery-item item-8">
-              <img src="herGallery/img25.jpg" alt="" />
-            </div>
-            <div class="gallery-item item-8">
-              <img src="herGallery/img26.jpg" alt="" />
-            </div>
-            <div class="gallery-item item-8">
-              <img src="herGallery/img27.jpg" alt="" />
-            </div>
-            <div class="gallery-item item-8">
-              <img src="herGallery/img28.jpg" alt="" />
-            </div>
-            <div class="gallery-item item-8">
-              <img src="herGallery/img29.jpg" alt="" />
-            </div>
-            <div class="gallery-item item-8">
-              <img src="herGallery/img30.jpg" alt="" />
-            </div>
-            <div class="gallery-item item-8">
-              <img src="herGallery/img31.jpg" alt="" />
-            </div>
-            <div class="gallery-item item-8">
-              <img src="herGallery/img32.jpg" alt="" />
-            </div>
-            <div class="gallery-item item-8">
-              <img src="herGallery/img33.jpg" alt="" />
-            </div>
-            <div class="gallery-item item-8">
-              <img src="herGallery/img34.jpg" alt="" />
-            </div>
-            <div class="gallery-item item-8">
-              <img src="herGallery/img35.jpg" alt="" />
-            </div>
-            <div class="gallery-item item-8">
-              <img src="herGallery/img36.jpg" alt="" />
-            </div>
-            <div class="gallery-item item-8">
-              <img src="herGallery/img37.jpg" alt="" />
-            </div>
-            <div class="gallery-item item-8">
-              <img src="herGallery/img38.jpg" alt="" />
-            </div>
-            <div class="gallery-item item-8">
-              <img src="herGallery/img39.jpg" alt="" />
-            </div>
-            <div class="gallery-item item-8">
-              <img src="herGallery/img40.jpg" alt="" />
-            </div>
-            <div class="gallery-item item-8">
-              <img src="herGallery/img41.jpg" alt="" />
-            </div>
-            <div class="gallery-item item-8">
-              <img src="herGallery/img42.jpg" alt="" />
-            </div>
-            <div class="gallery-item item-8">
-              <img src="herGallery/img43.jpg" alt="" />
-            </div>
-            <div class="gallery-item item-8">
-              <img src="herGallery/img44.jpg" alt="" />
-            </div>
-            <div class="gallery-item item-8">
-              <img src="herGallery/img45.jpg" alt="" />
-            </div>
-            <div class="gallery-item item-8">
-              <img src="herGallery/img46.jpg" alt="" />
-            </div>
-            <div class="gallery-item item-8">
-              <img src="herGallery/img47.jpg" alt="" />
-            </div>
-            <div class="gallery-item item-8">
-              <img src="herGallery/img48.jpg" alt="" />
-            </div>
-            <div class="gallery-item item-8">
-              <img src="herGallery/img49.jpg" alt="" />
-            </div>
-            <div class="gallery-item item-8">
-              <img src="herGallery/img50.jpg" alt="" />
-            </div>
-            <div class="gallery-item item-8">
-              <img src="herGallery/img51.jpg" alt="" />
-            </div>
-            <div class="gallery-item item-8">
-              <img src="herGallery/img52.jpg" alt="" />
-            </div>
-            <div class="gallery-item item-8">
-              <img src="herGallery/img53.jpg" alt="" />
-            </div>
-            <div class="gallery-item item-8">
-              <img src="herGallery/img54.jpg" alt="" />
-            </div>
-            <div class="gallery-item item-8">
-              <img src="herGallery/img55.jpg" alt="" />
-            </div>
-            <div class="gallery-item item-8">
-              <img src="herGallery/img56.jpg" alt="" />
-            </div>
-            <div class="gallery-item item-8">
-              <img src="herGallery/img57.jpg" alt="" />
-            </div>
-          </div>
+          <div class="imgs-gallery"></div>
 
-          <button class="btn yes-btn" id="surpriseBackBtn">Back</button>
+          <button class="btn yes-btn back-btn" id="surpriseBackBtn">
+            Back
+          </button>
         </div>
       </section>
     </main>
