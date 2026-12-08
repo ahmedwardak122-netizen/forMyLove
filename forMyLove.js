@@ -1262,7 +1262,7 @@ const galleryImageData = [
     alt: "A Special Day 💖",
   },
   {
-    src: "herGallery/img-010.jpg",
+    src: "herGallery/img-10.jpg",
     alt: "A Special Day 💖",
   },
   {
