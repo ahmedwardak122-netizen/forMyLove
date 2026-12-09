@@ -263,6 +263,32 @@ document.getElementById("ourLoveBackBtn").addEventListener("click", () => {
   showPage("bMemoriesPage");
 });
 
+document.getElementById("islamicBtn").addEventListener("click", () => {
+  showPage("islamicPage");
+});
+
+document.getElementById("islamicBackBtn").addEventListener("click", () => {
+  showPage("giftsPage");
+});
+
+document.getElementById("islamicImageCard").addEventListener("click", () => {
+  showPage("islamicImagesContainer");
+});
+
+document
+  .getElementById("islamicImagesBackBtn")
+  .addEventListener("click", () => {
+    showPage("islamicPage");
+  });
+
+document.getElementById("IslamicVideoCard").addEventListener("click", () => {
+  showPage("islamicVideoContainer");
+});
+
+document.getElementById("islamicVideoBackBtn").addEventListener("click", () => {
+  showPage("islamicPage");
+});
+
 // --------------- QUIZ ------------------
 
 const quizQuestion = [

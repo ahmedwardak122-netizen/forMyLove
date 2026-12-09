@@ -1449,3 +1449,16 @@
   font-size: 13px;
   font-weight: 600;
 }
+
+/* ================
+=================
+   Islamic stylings
+===================
+================= */
+
+.islamic-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
