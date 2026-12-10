@@ -1722,6 +1722,122 @@ const loveImages = [
     src: "ourImages/pic-13.jpg",
     date: "November 15, 2026",
   },
+  {
+    src: "ourImages/pic-14.png",
+    date: "November 15, 2026",
+  },
+  {
+    src: "ourImages/pic-15.webp",
+    date: "November 15, 2026",
+  },
+  {
+    src: "ourImages/pic-16.webp",
+    date: "November 15, 2026",
+  },
+  {
+    src: "ourImages/pic-17.webp",
+    date: "November 15, 2026",
+  },
+  {
+    src: "ourImages/pic-18.webp",
+    date: "November 15, 2026",
+  },
+  {
+    src: "ourImages/pic-19.png",
+    date: "November 15, 2026",
+  },
+  {
+    src: "ourImages/pic-20.png",
+    date: "November 15, 2026",
+  },
+  {
+    src: "ourImages/pic-21.png",
+    date: "November 15, 2026",
+  },
+  {
+    src: "ourImages/pic-22.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "ourImages/pic-23.png",
+    date: "November 15, 2026",
+  },
+  {
+    src: "ourImages/pic-24.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "ourImages/pic-25.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "ourImages/pic-26.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "ourImages/pic-27.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "ourImages/pic-28.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "ourImages/pic-29.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "ourImages/pic-30.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "ourImages/pic-31.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "ourImages/pic-32.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "ourImages/pic-33.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "ourImages/pic-34.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "ourImages/pic-35.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "ourImages/pic-36.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "ourImages/pic-37.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "ourImages/pic-38.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "ourImages/pic-39.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "ourImages/pic-40.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "ourImages/pic-41.webp",
+    date: "November 15, 2026",
+  },
+  {
+    src: "ourImages/pic-42.webp",
+    date: "November 15, 2026",
+  },
 ];
 
 // HTML ELEMENTS
