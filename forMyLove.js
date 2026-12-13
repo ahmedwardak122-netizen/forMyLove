@@ -1009,23 +1009,43 @@ document.getElementById("galleryBackBtn").addEventListener("click", () => {
 
 const videos = [
   {
-    src: "images/video-1.mp4",
+    src: "ourVideos/video-01.mp4",
     date: "October 21, 2026",
   },
   {
-    src: "images/video-2.mp4",
+    src: "ourVideos/video-02.mp4",
     date: "December 6, 2026",
   },
   {
-    src: "images/video-3.mp4",
+    src: "ourVideos/video-03.mp4",
     date: "December 6, 2026",
   },
   {
-    src: "images/video-4.mp4",
+    src: "ourVideos/video-04.mp4",
     date: "November 22, 2026",
   },
   {
-    src: "images/video-11.mp4",
+    src: "ourVideos/video-05.mp4",
+    date: "December 5, 2026",
+  },
+  {
+    src: "ourVideos/video-06.mp4",
+    date: "December 5, 2026",
+  },
+  {
+    src: "ourVideos/video-07.mp4",
+    date: "December 5, 2026",
+  },
+  {
+    src: "ourVideos/video-08.mp4",
+    date: "December 5, 2026",
+  },
+  {
+    src: "ourVideos/video-09.mp4",
+    date: "December 5, 2026",
+  },
+  {
+    src: "ourVideos/video-10.mp4",
     date: "December 5, 2026",
   },
 ];
@@ -1974,3 +1994,525 @@ imageViewer.addEventListener("click", (event) => {
 /* =================================
    OUR ISLAMIC SECTION
 ================================= */
+
+const islamicImages = [
+  {
+    src: "islamic/img-01.png",
+    date: "October 21, 2026",
+  },
+  {
+    src: "islamic/img-02.png",
+    date: "November 1, 2026",
+  },
+  {
+    src: "islamic/img-03.jpg",
+    date: "November 5, 2026",
+  },
+  {
+    src: "islamic/img-04.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-05.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-06.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-07.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-08.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-09.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-10.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-11.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-12.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-13.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-14.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-15.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-16.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-17.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-18.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-19.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-20.webp",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-21.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-22.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-23.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-24.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-25.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-26.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-27.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-28.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-29.png",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-30.png",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-31.png",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-32.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-33.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-34.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-35.png",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-36.png",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-37.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-38.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-39.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-40.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-41.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-42.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-43.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-44.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-45.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-46.png",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-47.png",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-48.png",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-49.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-50.png",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-51.png",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-52.png",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-53.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-54.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-55.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-56.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-57.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-58.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-59.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-60.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-61.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-62.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-63.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-64.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-65.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-66.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-67.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-68.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-69.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-70.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-71.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-72.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-73.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-74.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-75.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-76.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-77.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-78.png",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-79.png",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-80.png",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-81.png",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-82.png",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-83.png",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-84.png",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-85.png",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-86.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-87.png",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-88.png",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-89.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-90.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-91.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-92.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-93.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-94.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-95.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-96.webp",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-97.webp",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-98.png",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-99.png",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-100.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-101.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-102.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-103.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-104.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-105.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-106.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-107.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-108.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-109.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-110.webp",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-111.webp",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-112.webp",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-113.webp",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-114.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-115.png",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-116.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-117.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-118.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-119.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-120.jpg",
+    date: "November 15, 2026",
+  },
+  {
+    src: "islamic/img-121.jpg",
+    date: "November 15, 2026",
+  },
+];
+
+// HTML ELEMENTS
+
+const ourIslamicImages = document.querySelector(".islamic-images");
+
+// DISPLAY IMAGES
+
+function displayIslamicImages() {
+  ourIslamicImages.innerHTML = "";
+
+  islamicImages.forEach((image, index) => {
+    const card = document.createElement("div");
+
+    card.className = "islamic-image-card";
+
+    const img = document.createElement("img");
+    img.src = image.src;
+    img.alt = "";
+    img.loading = "lazy";
+
+    const date = document.createElement("div");
+    date.className = "image-date";
+    date.textContent = image.date;
+
+    card.append(img, date);
+
+    card.addEventListener("click", () => {
+      openFullscreen(index);
+    });
+
+    ourIslamicImages.appendChild(card);
+  });
+}
+
+displayIslamicImages();
