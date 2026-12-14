@@ -8,6 +8,8 @@
     <link rel="stylesheet" href="forMyLove.css" />
   </head>
   <body>
+    <div class="hearts-container" id="hearts"></div>
+
     <!-- PASSWORD LOCK SCREEN -->
 
     <div id="lockScreen">
@@ -18,11 +20,21 @@
 
         <p>Enter the password to open this website</p>
 
-        <input
-          type="password"
-          id="passwordInput"
-          placeholder="Enter password"
-        />
+        <div class="password-field">
+          <input
+            type="password"
+            id="passwordInput"
+            placeholder="Enter password"
+          />
+
+          <button
+            type="button"
+            class="password-toggle"
+            data-target="passwordInput"
+          >
+            Show
+          </button>
+        </div>
 
         <button id="unlockBtn">UNLOCK ❤️</button>
 
@@ -46,27 +58,55 @@
 
         <label for="currentPassword"> Current Password </label>
 
-        <input
-          type="password"
-          id="currentPassword"
-          placeholder="Current Password"
-        />
+        <div class="password-field">
+          <input
+            type="password"
+            id="currentPassword"
+            placeholder="Current Password"
+          />
+          <button
+            type="button"
+            class="password-toggle"
+            data-target="currentPassword"
+          >
+            Show
+          </button>
+        </div>
 
         <!-- NEW PASSWORD -->
 
         <label for="newPassword"> New Password</label>
 
-        <input type="password" id="newPassword" placeholder="New Password" />
+        <div class="password-field">
+          <input type="password" id="newPassword" placeholder="New Password" />
+
+          <button
+            type="button"
+            class="password-toggle"
+            data-target="newPassword"
+          >
+            Show
+          </button>
+        </div>
 
         <!-- CONFIRM PASSWORD -->
 
         <label for="confirmPassword"> Confirm New Password</label>
 
-        <input
-          type="password"
-          id="confirmPassword"
-          placeholder="Confirm New Password"
-        />
+        <div class="password-field">
+          <input
+            type="password"
+            id="confirmPassword"
+            placeholder="Confirm New Password"
+          />
+          <button
+            type="button"
+            class="password-toggle"
+            data-target="confirmPassword"
+          >
+            Show
+          </button>
+        </div>
 
         <button class="save-password-btn" id="savePasswordBtn">
           CHANGE PASSWORD ❤️
@@ -366,17 +406,38 @@
         </div>
       </section>
 
+      <!-- Islamic Fullscreen Viewer -->
+      <div class="islamic-viewer" id="islamicViewer">
+        <button class="islamic-viewer-close" id="islamicViewerClose">
+          &times;
+        </button>
+
+        <button class="islamic-viewer-prev" id="islamicViewerPrev">
+          &#10094;
+        </button>
+
+        <div class="islamic-viewer-content">
+          <img id="islamicFullscreenImage" src="" alt="Islamic Image" />
+          <p id="islamicFullscreenDate"></p>
+        </div>
+
+        <button class="islamic-viewer-next" id="islamicViewerNext">
+          &#10095;
+        </button>
+      </div>
+
       <!-- page 11 -->
 
       <section class="page" id="islamicVideoContainer">
-        <div>
+        <div class="card islamic-vid-card">
           <h1>islamic videos</h1>
 
-          <div class="islamic-videos"></div>
+          <div class="islamic-videos" id="islamicVideos"></div>
+
+          <button class="btn primary-btn back-btn" id="islamicVideoBackBtn">
+            Back
+          </button>
         </div>
-        <button class="btn primary-btn back-btn" id="islamicVideoBackBtn">
-          Back
-        </button>
       </section>
     </main>
 

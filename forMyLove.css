@@ -1450,6 +1450,42 @@
   font-weight: 600;
 }
 
+/* ==========================
+   SHOW / HIDE PASSWORD
+========================== */
+
+.password-field {
+  position: relative;
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.password-field input {
+  width: 100%;
+  box-sizing: border-box;
+  padding-right: 65px;
+  margin-bottom: 0;
+}
+
+.password-toggle {
+  position: absolute;
+  right: 12px;
+  top: 40%;
+  transform: translateY(-50%);
+
+  border: none;
+  background: transparent;
+  color: #ff365b;
+
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.password-toggle:hover {
+  color: #e91425;
+}
+
 /* ================
 =================
    Islamic stylings
@@ -1514,6 +1550,85 @@
   display: block;
 }
 
+/* Islamic Fullscreen Viewer */
+.islamic-viewer {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(0, 0, 0, 0.96);
+
+  display: none;
+  align-items: center;
+  justify-content: center;
+}
+
+.islamic-viewer.show {
+  display: flex;
+}
+
+.islamic-viewer-content {
+  text-align: center;
+  max-width: 90%;
+  max-height: 85vh;
+}
+
+.islamic-viewer-content img {
+  max-width: 100%;
+  max-height: 75vh;
+  object-fit: contain;
+  border-radius: 10px;
+}
+
+.islamic-viewer-content p {
+  color: white;
+  margin-top: 12px;
+  font-size: 16px;
+}
+
+.islamic-viewer-close,
+.islamic-viewer-prev,
+.islamic-viewer-next {
+  position: absolute;
+  z-index: 10;
+  border: none;
+  color: white;
+  background: rgba(255, 255, 255, 0.15);
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+.islamic-viewer-close:hover,
+.islamic-viewer-prev:hover,
+.islamic-viewer-next:hover {
+  background-color: #8b2635;
+}
+
+.islamic-viewer-close {
+  top: 20px;
+  right: 30px;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  font-size: 30px;
+}
+
+.islamic-viewer-prev,
+.islamic-viewer-next {
+  top: 50%;
+  transform: translateY(-50%);
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  font-size: 22px;
+}
+
+.islamic-viewer-prev {
+  left: 25px;
+}
+
+.islamic-viewer-next {
+  right: 25px;
+}
+
 /* DATE ON IMAGE */
 
 .islamic-image-card .image-date {
@@ -1527,4 +1642,123 @@
   font-size: 14px;
   font-weight: 600;
   background: linear-gradient(transparent, rgba(0, 0, 0, 0.75));
+}
+
+.islamic-vid-card {
+  width: 100%;
+  height: 100vh;
+  padding: 25px 25px 12px 25px;
+  box-sizing: border-box;
+
+  display: block;
+
+  overflow-y: auto;
+  overflow-x: hidden;
+
+  scrollbar-width: thin;
+  scrollbar-color: #ff3e6c transparent;
+
+  position: relative;
+}
+
+.islamic-vid-card h1 {
+  font-size: 36px;
+  background: linear-gradient(to right, rgb(247, 166, 179), purple, red);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  margin-bottom: 25px;
+}
+
+.islamic-videos {
+  width: 100%;
+  display: grid;
+  align-items: start;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.islamic-video-item {
+  width: 100%;
+  min-width: 0;
+  text-align: center;
+}
+
+.islamic-video-item video {
+  width: 100%;
+  height: 360px;
+  display: block;
+  object-fit: contain;
+  background: #161218;
+  border-radius: 12px;
+}
+
+.islamic-video-item p {
+  margin-top: 10px;
+  color: #ff3e6c;
+  font-weight: bold;
+}
+
+.islamic-vid-card .back-btn {
+  display: block;
+  position: sticky;
+  bottom: 0;
+
+  z-index: 100;
+  margin-top: 20px;
+  margin-right: 15px;
+  margin-left: auto;
+  flex-shrink: 0;
+}
+
+@media (max-width: 700px) {
+  .islamic-videos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 450px) {
+  .islamic-videos {
+    grid-template-columns: 1fr;
+  }
+}
+
+.hearts-container {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.heart {
+  position: absolute;
+  bottom: -50px;
+  color: #ff4d79;
+  font-size: 20px;
+  opacity: 0;
+  animation: floatHeart linear forwards;
+}
+
+@keyframes floatHeart {
+  0% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 0;
+  }
+
+  15% {
+    opacity: 0.7;
+  }
+
+  85% {
+    opacity: 0.7;
+  }
+
+  100% {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
 }

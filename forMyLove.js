@@ -174,6 +174,28 @@ savePasswordBtn.addEventListener("click", function () {
   }, 1200);
 });
 
+/* =================================
+   SHOW / HIDE PASSWORD
+================================= */
+
+const passwordToggleButtons = document.querySelectorAll(".password-toggle");
+
+passwordToggleButtons.forEach((button) => {
+  button.addEventListener("click", function () {
+    const targetId = this.dataset.target;
+
+    const targetInput = document.getElementById(targetId);
+
+    if (targetInput.type === "password") {
+      targetInput.type = "text";
+      this.textContent = "Hide";
+    } else {
+      targetInput.type = "password";
+      this.textContent = "Show";
+    }
+  });
+});
+
 // starting JS for website here
 
 const pages = document.querySelectorAll(".page");
@@ -2508,7 +2530,7 @@ function displayIslamicImages() {
     card.append(img, date);
 
     card.addEventListener("click", () => {
-      openFullscreen(index);
+      openIslamicFullscreen(index);
     });
 
     ourIslamicImages.appendChild(card);
@@ -2516,3 +2538,177 @@ function displayIslamicImages() {
 }
 
 displayIslamicImages();
+
+// Islamic Fullscreen Viewer
+const islamicViewer = document.getElementById("islamicViewer");
+const islamicFullscreenImage = document.getElementById(
+  "islamicFullscreenImage",
+);
+const islamicFullscreenDate = document.getElementById("islamicFullscreenDate");
+
+const islamicViewerClose = document.getElementById("islamicViewerClose");
+const islamicViewerPrev = document.getElementById("islamicViewerPrev");
+const islamicViewerNext = document.getElementById("islamicViewerNext");
+
+let currentIslamicIndex = 0;
+
+function openIslamicFullscreen(index) {
+  currentIslamicIndex = index;
+  updateIslamicFullscreen();
+
+  islamicViewer.classList.add("show");
+}
+
+function updateIslamicFullscreen() {
+  const image = islamicImages[currentIslamicIndex];
+
+  islamicFullscreenImage.src = image.src;
+  islamicFullscreenDate.textContent = image.date;
+}
+
+islamicViewerNext.addEventListener("click", () => {
+  currentIslamicIndex = (currentIslamicIndex + 1) % islamicImages.length;
+
+  updateIslamicFullscreen();
+});
+
+islamicViewerPrev.addEventListener("click", () => {
+  currentIslamicIndex =
+    (currentIslamicIndex - 1 + islamicImages.length) % islamicImages.length;
+
+  updateIslamicFullscreen();
+});
+
+islamicViewerClose.addEventListener("click", closeIslamicFullscreen);
+
+function closeIslamicFullscreen() {
+  islamicViewer.classList.remove("show");
+  islamicFullscreenImage.src = "";
+}
+
+islamicViewer.addEventListener("click", (event) => {
+  if (event.target === islamicViewer) {
+    closeIslamicFullscreen();
+  }
+});
+
+document.addEventListener("keydown", (event) => {
+  if (!islamicViewer.classList.contains("show")) return;
+
+  if (event.key === "Escape") closeIslamicFullscreen();
+
+  if (event.key === "ArrowRight") islamicViewerNext.click();
+
+  if (event.key === "ArrowLeft") islamicViewerPrev.click();
+});
+
+/* ==============
+================
+     JS for islamic videos
+     ====================
+     ================== */
+
+const videosObj = [
+  {
+    src: "islamic/video-01.mp4",
+    date: "October 21, 2026",
+  },
+  {
+    src: "islamic/video-02.mp4",
+    date: "December 6, 2026",
+  },
+  {
+    src: "islamic/video-03.mp4",
+    date: "December 6, 2026",
+  },
+  {
+    src: "islamic/video-04.mp4",
+    date: "November 22, 2026",
+  },
+  {
+    src: "islamic/video-05.mp4",
+    date: "December 5, 2026",
+  },
+  {
+    src: "islamic/video-06.mp4",
+    date: "December 5, 2026",
+  },
+  {
+    src: "islamic/video-07.mp4",
+    date: "December 5, 2026",
+  },
+  {
+    src: "islamic/video-08.mp4",
+    date: "December 5, 2026",
+  },
+  {
+    src: "islamic/video-09.mp4",
+    date: "December 5, 2026",
+  },
+  {
+    src: "islamic/video-10.mp4",
+    date: "December 5, 2026",
+  },
+];
+
+const islamicVideos = document.getElementById("islamicVideos");
+
+videosObj.forEach((videos) => {
+  const videosItem = document.createElement("div");
+  videosItem.className = "islamic-video-item";
+
+  videosItem.innerHTML = `
+    <video controls playsinline preload="metadata">
+      <source src="${videos.src}" type="video/mp4">
+    </video>
+
+    <p>${videos.date}</p>
+  `;
+
+  islamicVideos.appendChild(videosItem);
+});
+
+// stops the previous video when new video is played
+const islamicAllVideos = islamicVideos.querySelectorAll("video");
+
+islamicAllVideos.forEach((currentVideos) => {
+  currentVideos.addEventListener("play", () => {
+    islamicAllVideos.forEach((otherVideos) => {
+      if (otherVideos !== currentVideos) {
+        otherVideos.pause();
+      }
+    });
+  });
+});
+
+const islamicVideoBackBtn = document.getElementById("islamicVideoBackBtn");
+islamicVideoBackBtn.addEventListener("click", () => {
+  islamicAllVideos.forEach((video) => {
+    video.pause();
+    video.currentTime = 0;
+  });
+});
+
+// heartssssssss
+
+const heartsContainer = document.getElementById("hearts");
+
+function createHeart() {
+  const heart = document.createElement("span");
+
+  heart.classList.add("heart");
+  heart.innerHTML = "♥";
+
+  heart.style.left = Math.random() * 100 + "%";
+  heart.style.fontSize = Math.random() * 20 + 12 + "px";
+  heart.style.animationDuration = Math.random() * 5 + 5 + "s";
+
+  heartsContainer.appendChild(heart);
+
+  setTimeout(() => {
+    heart.remove();
+  }, 10000);
+}
+
+// Create a new heart every 500 milliseconds
+setInterval(createHeart, 500);
