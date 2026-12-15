@@ -1070,6 +1070,158 @@ const videos = [
     src: "ourVideos/video-10.mp4",
     date: "December 5, 2026",
   },
+  {
+    src: "ourVideos/video-11.mp4",
+    date: "December 5, 2026",
+  },
+  {
+    src: "ourVideos/video-12.mp4",
+    date: "December 5, 2026",
+  },
+  {
+    src: "ourVideos/video-13.mp4",
+    date: "December 5, 2026",
+  },
+  {
+    src: "ourVideos/video-14.mp4",
+    date: "December 5, 2026",
+  },
+  {
+    src: "ourVideos/video-15.mp4",
+    date: "December 5, 2026",
+  },
+  {
+    src: "ourVideos/video-16.mp4",
+    date: "December 5, 2026",
+  },
+  {
+    src: "ourVideos/video-17.mp4",
+    date: "December 5, 2026",
+  },
+  {
+    src: "ourVideos/video-18.mp4",
+    date: "December 5, 2026",
+  },
+  {
+    src: "ourVideos/video-19.mp4",
+    date: "December 5, 2026",
+  },
+  {
+    src: "ourVideos/video-20.mp4",
+    date: "December 5, 2026",
+  },
+  {
+    src: "ourVideos/video-21.mp4",
+    date: "December 5, 2026",
+  },
+  {
+    src: "ourVideos/video-22.mp4",
+    date: "December 5, 2026",
+  },
+  {
+    src: "ourVideos/video-23.mp4",
+    date: "December 5, 2026",
+  },
+  {
+    src: "ourVideos/video-24.mp4",
+    date: "December 5, 2026",
+  },
+  {
+    src: "ourVideos/video-25.mp4",
+    date: "December 5, 2026",
+  },
+  {
+    src: "ourVideos/video-26.mp4",
+    date: "December 5, 2026",
+  },
+  {
+    src: "ourVideos/video-27.mp4",
+    date: "December 5, 2026",
+  },
+  {
+    src: "ourVideos/video-28.mp4",
+    date: "December 5, 2026",
+  },
+  {
+    src: "ourVideos/video-29.mp4",
+    date: "December 5, 2026",
+  },
+  {
+    src: "ourVideos/video-30.mp4",
+    date: "December 5, 2026",
+  },
+  {
+    src: "ourVideos/video-31.mp4",
+    date: "December 5, 2026",
+  },
+  {
+    src: "ourVideos/video-32.mp4",
+    date: "December 5, 2026",
+  },
+  {
+    src: "ourVideos/video-33.mp4",
+    date: "December 5, 2026",
+  },
+  {
+    src: "ourVideos/video-34.mp4",
+    date: "December 5, 2026",
+  },
+  {
+    src: "ourVideos/video-35.mp4",
+    date: "December 5, 2026",
+  },
+  {
+    src: "ourVideos/video-36.mp4",
+    date: "December 5, 2026",
+  },
+  {
+    src: "ourVideos/video-37.mp4",
+    date: "December 5, 2026",
+  },
+  {
+    src: "ourVideos/video-38.mp4",
+    date: "December 5, 2026",
+  },
+  {
+    src: "ourVideos/video-39.mp4",
+    date: "December 5, 2026",
+  },
+  {
+    src: "ourVideos/video-40.mp4",
+    date: "December 5, 2026",
+  },
+  {
+    src: "ourVideos/video-41.mp4",
+    date: "December 5, 2026",
+  },
+  {
+    src: "ourVideos/video-42.mp4",
+    date: "December 5, 2026",
+  },
+  {
+    src: "ourVideos/video-43.mp4",
+    date: "December 5, 2026",
+  },
+  {
+    src: "ourVideos/video-44.mp4",
+    date: "December 5, 2026",
+  },
+  {
+    src: "ourVideos/video-45.mp4",
+    date: "December 5, 2026",
+  },
+  {
+    src: "ourVideos/video-46.mp4",
+    date: "December 5, 2026",
+  },
+  {
+    src: "ourVideos/video-47.mp4",
+    date: "December 5, 2026",
+  },
+  {
+    src: "ourVideos/video-48.mp4",
+    date: "December 5, 2026",
+  },
 ];
 
 const videosContainer = document.getElementById("videosContainer");

@@ -2,6 +2,7 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
 }
 :root {
   --pink: #ffc5d2;
@@ -1761,4 +1762,19 @@
     transform: translateY(-110vh) rotate(360deg);
     opacity: 0;
   }
+}
+
+.elegant-font {
+  font-family: "Great Vibes", cursive;
+  font-size: 65px;
+  font-weight: 500;
+  color: #b52d5c;
+  text-align: center;
+}
+.elegant-font1 {
+  font-family: "Great Vibes", cursive;
+  font-size: 45px;
+  font-weight: 400;
+  color: #b52d5c;
+  text-align: center;
 }
