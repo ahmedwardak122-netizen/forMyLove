@@ -545,54 +545,133 @@ const letters = [
   },
 
   {
-    greeting: "My Beautiful Love,",
+    greeting: "From My Love❤️,",
 
     message: `
-            I wish you could see yourself through my eyes, even for just a
-            moment. You would understand how special you are to me and how
-            much happiness you bring into my life.
-
-            You are one of the most beautiful parts of my world, and I never
-            want you to forget that.
+           I’m not very good at expressing my feelings, 
+           and not even good at finding the right words 
+           to do it. Since our Nikah, I’ve been thinking 
+           a lot about you and all the things we’ve been 
+           talking about. ☺️
+           It doesn’t matter how busy I am, what I’m doing, 
+           or who I’m talking to or where I am. Subconsciously, 
+           you’re always there, always remember .. 🌸
+           This is all new to me and maybe to us , and I’m asking 
+           Allah to bring nothing but goodness and to pour His 
+           blessings into this relationship.
         `,
 
-    closing: "With All My Love ❤️",
-    date: "December 1, 2026",
+    closing: "To Me ❤️",
+    date: "August 30, 2026",
   },
 
   {
-    greeting: "To My Favorite Person,",
+    greeting: "From Me❤️,",
 
     message: `
-            Sometimes I wonder how I got so lucky to have someone like you
-            in my life.
+           I am lost here🥹
+           This means a world to me. I remember you in every 
+           moment. You are always on my mind😇
+           I dont know if there is a moment in my life where 
+           i dont remember you...
+           You are my favorite part of the day.
+           I dont how but you have become a very special and 
+           important person in life🥰
 
-            You make ordinary days feel special, and even the smallest
-            moments become beautiful when they involve you.
-
-            Thank you for being you, my love.
+           May Allah keep us together fi dunya wal akhira
         `,
 
-    closing: "Yours Forever 💗",
-    date: "December 5, 2026",
+    closing: "To My Love❤️",
+    date: "August 30, 2026",
   },
 
   {
-    greeting: "My Dearest Fatima,",
+    greeting: "From Me❤️,",
 
     message: `
-            No matter how many miles separate us, you will always be close
-            to my heart.
-
-            Distance may keep us apart physically, but it cannot change the
-            love I have for you.
-
-            I look forward to all the beautiful memories we still have
-            waiting for us.
+          I dont know where and how to start.
+          I cannot find best words to describe you. You mean 
+          everything to mean🤗.
+          You are my four seasons. I know, it has been only 
+          a month since we are together but being with you is 
+          all i want.
+          I may not find best words to express my feelings 
+          but  being with you feels easy, and that's rare🤭
         `,
 
-    closing: "Until We Meet Again ❤️",
-    date: "December 10, 2026",
+    closing: "To MyLove Najwa❤️",
+    date: "August 30, 2026",
+  },
+
+  {
+    greeting: "From My Love❤️,",
+
+    message: `
+          .. I already told you that wording my feeling is 
+          something I need to learn. I know what I am feeling 
+          toward you. It is a bit complicated but I am aware 
+          of them. I was asking Allah to bring peace to my heart 
+          and life and He blessed me with you. 
+          You are a good person, gentle, kind and thank you 
+          for all of your efforts all the time.
+          May Allah keep us and this relationship safe Ameen 🌸
+        `,
+
+    closing: "To Me❤️",
+    date: "August 31, 2026",
+  },
+
+  {
+    greeting: "From My Love❤️,",
+
+    message: `
+         You are in my heart, and sometimes it scares me 
+         when I realize how much you mean to me. Then I 
+         start to pray, and that brings peace to my heart. 
+         It feels like you are meant to be in my heart. 
+         Every prayer calm my heart and it feels like I 
+         can only love one person, and that person is YOU. 
+         I told you that when I received your proposal, 
+         there wasn’t any fear in my heart, and even now, 
+         it’s still the same. There are things that every 
+         time I see them, I remember only one person and 
+         that is you and I just smile at them. 
+         Thinking about you makes me smile, and I’m asking 
+         Allah to always bless this relationship with 
+         goodness. I am just so much grateful to have you 
+         in my life. 🥰♥️
+        `,
+
+    closing: "To Me❤️",
+    date: "September 04, 2026",
+  },
+
+  {
+    greeting: "From Me❤️,",
+
+    message: `
+        You are always in my heart. From the very first day 
+        i saw your picture, i  fell for you. And since day 
+        first untill today, i never felt any regret for a 
+        single second for loving you.  And as you expressed 
+        your feelings, this is and will be one of the heppiest 
+        days of my life.
+        You are Amanah from Almighty Allah and may Allah give 
+        me the strength to care of you and your feelings untill 
+        my last breath. 
+
+        May Allah protect us from jealous people and protect 
+        us from evil eyes and all kinds of harms. May Allah give 
+        us the strength to love each other every single day, 
+        take care of each other. May all give us every happiness, 
+        we ever dreamed of, pour his blessings into our relationship, 
+        make our minds and hearts peaceful. 
+
+        I LOVE You from the depth of my heart♥️
+        `,
+
+    closing: "To MyLove Najwa❤️",
+    date: "September 04, 2026",
   },
 ];
 
@@ -1311,8 +1390,11 @@ let currentDate = new Date(2026, 6, 1);
 const specialDates = {
   "2026-07-31": "❤️ Our Nikkah Day",
   "2026-08-01": "❤️ The day we had our very first Salaam",
+  "2026-08-10": "❤️ She sent me her First Photo",
   "2026-08-15": "❤️ We had our first voice call",
   "2026-08-20": "❤️ We had our first video call",
+  "2026-09-01": "❤️ A very special Day",
+  "2026-09-04": "❤️ A very special Day",
 };
 
 function displayCalendar() {
