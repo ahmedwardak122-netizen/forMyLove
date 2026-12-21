@@ -1947,6 +1947,450 @@ document.addEventListener("keydown", (event) => {
 
 const loveImages = [
   {
+    src: "ourImages/August-07-2026.jpg",
+    date: "August 07, 2026",
+  },
+  {
+    src: "ourImages/August-10-2026 (1).jpg",
+    date: "August 10, 2026 (1)",
+  },
+  {
+    src: "ourImages/August-10-2026 (2).jpg",
+    date: "August 10, 2026 (2)",
+  },
+  {
+    src: "ourImages/August-10-2026 (3).jpg",
+    date: "August 10, 2026 (3)",
+  },
+  {
+    src: "ourImages/August-10-2026 (4).jpg",
+    date: "August 10, 2026 (4)",
+  },
+  {
+    src: "ourImages/August-10-2026 (5).jpg",
+    date: "August 10, 2026 (5)",
+  },
+  {
+    src: "ourImages/August-10-2026 (6).jpg",
+    date: "August 10, 2026 (6)",
+  },
+  {
+    src: "ourImages/August-10-2026 (7).jpg",
+    date: "August 10, 2026 (7)",
+  },
+  {
+    src: "ourImages/August-10-2026 (8).jpg",
+    date: "August 10, 2026 (8)",
+  },
+  {
+    src: "ourImages/August-10-2026 (9).jpg",
+    date: "August 10, 2026 (9)",
+  },
+  {
+    src: "ourImages/August-10-2026 (10).jpg",
+    date: "August 10, 2026 (10)",
+  },
+  {
+    src: "ourImages/August-10-2026 (11).jpg",
+    date: "August 10, 2026 (11)",
+  },
+  {
+    src: "ourImages/August-20-2026.jpg",
+    date: "August 20, 2026",
+  },
+  {
+    src: "ourImages/August-22-2026.jpg",
+    date: "August 22, 2026",
+  },
+  {
+    src: "ourImages/August-24-2026.jpg",
+    date: "August 24, 2026",
+  },
+  {
+    src: "ourImages/August-27-2026.jpg",
+    date: "August 27, 2026",
+  },
+  {
+    src: "ourImages/August-28-2026.jpg",
+    date: "August 28, 2026",
+  },
+  {
+    src: "ourImages/August-30-2026.jpg",
+    date: "August 30, 2026",
+  },
+  {
+    src: "ourImages/September-01-2026 (1).jpg",
+    date: "September 01, 2026 (1)",
+  },
+  {
+    src: "ourImages/September-01-2026 (2).jpg",
+    date: "September 01, 2026 (2)",
+  },
+  {
+    src: "ourImages/September-01-2026 (3).jpg",
+    date: "September 01, 2026 (3)",
+  },
+  {
+    src: "ourImages/September-02-2026 (1).jpg",
+    date: "September 02, 2026 (1)",
+  },
+  {
+    src: "ourImages/September-02-2026 (2).jpg",
+    date: "September 02, 2026 (2)",
+  },
+  {
+    src: "ourImages/September-02-2026 (3).jpg",
+    date: "September 02, 2026 (3)",
+  },
+  {
+    src: "ourImages/September-03-2026.jpg",
+    date: "September 03, 2026",
+  },
+  {
+    src: "ourImages/September-04-2026.jpg",
+    date: "September 04, 2026",
+  },
+  {
+    src: "ourImages/September-06-2026.jpg",
+    date: "September 06, 2026",
+  },
+  {
+    src: "ourImages/September-10-2026 (1).jpg",
+    date: "September 10, 2026 (1)",
+  },
+  {
+    src: "ourImages/September-10-2026 (2).jpg",
+    date: "September 10, 2026 (2)",
+  },
+  {
+    src: "ourImages/September-10-2026 (3).jpg",
+    date: "September 10, 2026 (3)",
+  },
+  {
+    src: "ourImages/September-10-2026 (4).jpg",
+    date: "September 10, 2026 (4)",
+  },
+  {
+    src: "ourImages/September-10-2026 (5).jpg",
+    date: "September 10, 2026 (5)",
+  },
+  {
+    src: "ourImages/September-11-2026.jpg",
+    date: "September 11, 2026",
+  },
+  {
+    src: "ourImages/September-15-2026.jpg",
+    date: "September 15, 2026",
+  },
+  {
+    src: "ourImages/September-19-2026.jpg",
+    date: "September 19, 2026",
+  },
+  {
+    src: "ourImages/September-23-2026 (1).jpg",
+    date: "September 23, 2026 (1)",
+  },
+  {
+    src: "ourImages/September-23-2026 (2).jpg",
+    date: "September 23, 2026 (2)",
+  },
+  {
+    src: "ourImages/September-25-2026.jpg",
+    date: "September 25, 2026",
+  },
+  {
+    src: "ourImages/September-28-2026.jpg",
+    date: "September 28, 2026",
+  },
+  {
+    src: "ourImages/October-02-2026.jpg",
+    date: "October 02, 2026",
+  },
+  {
+    src: "ourImages/October-07-2026 (1).jpg",
+    date: "October 07, 2026 (1)",
+  },
+  {
+    src: "ourImages/October-07-2026 (2).jpg",
+    date: "October 07, 2026 (2)",
+  },
+  {
+    src: "ourImages/October-07-2026 (3).jpg",
+    date: "October 07, 2026 (3)",
+  },
+  {
+    src: "ourImages/October-07-2026 (4).jpg",
+    date: "October 07, 2026 (4)",
+  },
+  {
+    src: "ourImages/October-07-2026 (5).jpg",
+    date: "October 07, 2026 (5)",
+  },
+  {
+    src: "ourImages/October-07-2026 (6).jpg",
+    date: "October 07, 2026 (6)",
+  },
+  {
+    src: "ourImages/October-07-2026 (7).jpg",
+    date: "October 07, 2026 (7)",
+  },
+  {
+    src: "ourImages/October-07-2026 (8).jpg",
+    date: "October 07, 2026 (8)",
+  },
+  {
+    src: "ourImages/October-07-2026 (9).jpg",
+    date: "October 07, 2026 (9)",
+  },
+  {
+    src: "ourImages/October-07-2026 (10).jpg",
+    date: "October 07, 2026 (10)",
+  },
+  {
+    src: "ourImages/October-07-2026 (11).jpg",
+    date: "October 07, 2026 (11)",
+  },
+  {
+    src: "ourImages/October-09-2026 (1).jpg",
+    date: "October 09, 2026 (1)",
+  },
+  {
+    src: "ourImages/October-09-2026 (2).jpg",
+    date: "October 09, 2026 (2)",
+  },
+  {
+    src: "ourImages/October-10-2026 (1).jpg",
+    date: "October 10, 2026 (1)",
+  },
+  {
+    src: "ourImages/October-10-2026 (2).jpg",
+    date: "October 10, 2026 (2)",
+  },
+  {
+    src: "ourImages/October-11-2026.jpg",
+    date: "October 11, 2026",
+  },
+  {
+    src: "ourImages/October-14-2026 (1).jpg",
+    date: "October 14, 2026 (1)",
+  },
+  {
+    src: "ourImages/October-14-2026 (2).jpg",
+    date: "October 14, 2026 (2)",
+  },
+  {
+    src: "ourImages/October-15-2026.jpg",
+    date: "October 15, 2026",
+  },
+  {
+    src: "ourImages/October-17-2026 (1).jpg",
+    date: "October 17, 2026 (1)",
+  },
+  {
+    src: "ourImages/October-17-2026 (2).jpg",
+    date: "October 17, 2026 (2)",
+  },
+  {
+    src: "ourImages/October-17-2026 (3).jpg",
+    date: "October 17, 2026 (3)",
+  },
+  {
+    src: "ourImages/October-17-2026 (4).jpg",
+    date: "October 17, 2026 (4)",
+  },
+  {
+    src: "ourImages/October-17-2026 (5).jpg",
+    date: "October 17, 2026 (5)",
+  },
+  {
+    src: "ourImages/October-17-2026 (6).jpg",
+    date: "October 17, 2026 (6)",
+  },
+  {
+    src: "ourImages/October-17-2026 (7).jpg",
+    date: "October 17, 2026 (1)",
+  },
+  {
+    src: "ourImages/October-17-2026 (8).jpg",
+    date: "October 17, 2026 (8)",
+  },
+  {
+    src: "ourImages/October-17-2026 (9).jpg",
+    date: "October 17, 2026 (9)",
+  },
+  {
+    src: "ourImages/October-18-2026.jpg",
+    date: "October 18, 2026",
+  },
+  {
+    src: "ourImages/October-19-2026 (1).jpg",
+    date: "October 19, 2026 (1)",
+  },
+  {
+    src: "ourImages/October-19-2026 (2).jpg",
+    date: "October 19, 2026 (2)",
+  },
+  {
+    src: "ourImages/October-19-2026 (3).jpg",
+    date: "October 19, 2026 (3)",
+  },
+  {
+    src: "ourImages/October-20-2026.jpg",
+    date: "October 20, 2026",
+  },
+  {
+    src: "ourImages/October-22-2026.jpg",
+    date: "October 22, 2026",
+  },
+  {
+    src: "ourImages/October-26-2026 (1).jpg",
+    date: "October 26, 2026 (1)",
+  },
+  {
+    src: "ourImages/October-26-2026 (2).jpg",
+    date: "October 26, 2026 (2)",
+  },
+  {
+    src: "ourImages/October-26-2026 (3).jpg",
+    date: "October 26, 2026 (3)",
+  },
+  {
+    src: "ourImages/October-26-2026 (4).jpg",
+    date: "October 26, 2026 (4)",
+  },
+  {
+    src: "ourImages/October-26-2026 (5).jpg",
+    date: "October 26, 2026 (5)",
+  },
+  {
+    src: "ourImages/October-26-2026 (6).jpg",
+    date: "October 26, 2026 (6)",
+  },
+  {
+    src: "ourImages/October-26-2026 (7).jpg",
+    date: "October 26, 2026 (7)",
+  },
+  {
+    src: "ourImages/October-26-2026 (8).jpg",
+    date: "October 26, 2026 (8)",
+  },
+  {
+    src: "ourImages/October-26-2026 (9).jpg",
+    date: "October 26, 2026 (9)",
+  },
+  {
+    src: "ourImages/October-26-2026 (10).jpg",
+    date: "October 26, 2026 (10)",
+  },
+  {
+    src: "ourImages/October-27-2026.jpg",
+    date: "October 27, 2026",
+  },
+  {
+    src: "ourImages/October-28-2026 (1).jpg",
+    date: "October 28, 2026 (1)",
+  },
+  {
+    src: "ourImages/October-28-2026 (2).jpg",
+    date: "October 28, 2026 (2)",
+  },
+  {
+    src: "ourImages/October-28-2026 (3).jpg",
+    date: "October 28, 2026 (3)",
+  },
+  {
+    src: "ourImages/October-28-2026 (4).jpg",
+    date: "October 28, 2026 (4)",
+  },
+  {
+    src: "ourImages/October-31-2026.jpg",
+    date: "October 31, 2026",
+  },
+  {
+    src: "ourImages/November-02-2026.jpg",
+    date: "November 02, 2026",
+  },
+  {
+    src: "ourImages/November-05-2026.jpg",
+    date: "November 05, 2026",
+  },
+  {
+    src: "ourImages/November-09-2026.jpg",
+    date: "November 09, 2026",
+  },
+  {
+    src: "ourImages/November-10-2026.jpg",
+    date: "November 10, 2026",
+  },
+  {
+    src: "ourImagesNovember-11-2026.jpg",
+    date: "November 11, 2026",
+  },
+  {
+    src: "ourImages/November-12-2026 (1).jpg",
+    date: "November 12, 2026 (1)",
+  },
+  {
+    src: "ourImages/November-12-2026 (2).jpg",
+    date: "November 12, 2026 (2)",
+  },
+  {
+    src: "ourImages/November-12-2026 (3).jpg",
+    date: "November 12, 2026 (3)",
+  },
+  {
+    src: "ourImages/November-13-2026.jpg",
+    date: "November 13, 2026",
+  },
+  {
+    src: "ourImages/November-19-2026.jpg",
+    date: "November 19, 2026",
+  },
+  {
+    src: "ourImages/November-20-2026.jpg",
+    date: "November 20, 2026",
+  },
+  {
+    src: "ourImages/November-25-2026 (1).jpg",
+    date: "November 25, 2026 (1)",
+  },
+  {
+    src: "ourImages/November-25-2026 (2).jpg",
+    date: "November 25, 2026 (2)",
+  },
+  {
+    src: "ourImages/November-27-2026.jpg",
+    date: "November 27, 2026",
+  },
+  {
+    src: "ourImages/November-29-2026.jpg",
+    date: "November 29, 2026",
+  },
+  {
+    src: "ourImages/December-02-2026.jpg",
+    date: "December 02, 2026",
+  },
+  {
+    src: "ourImages/December-05-2026.jpg",
+    date: "December 05, 2026",
+  },
+  {
+    src: "ourImages/December-16-2026 (1).jpg",
+    date: "December 16, 2026 (1)",
+  },
+  {
+    src: "ourImages/December-16-2026 (2).jpg",
+    date: "December 16, 2026 (2)",
+  },
+  {
+    src: "ourImages/December-17-2026.jpg",
+    date: "December 17, 2026",
+  },
+  // {
+  //   src: "ourImages/November-29-2026.jpg",
+  //   date: "November 29, 2026",
+  // },
+  {
     src: "ourImages/pic-01.webp",
     date: "October 21, 2026",
   },
