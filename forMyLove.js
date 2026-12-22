@@ -1114,6 +1114,195 @@ const videos = [
     date: "October 21, 2026",
   },
   {
+    src: "ourVideos/August-10-2026.mp4",
+    date: "August 10, 2026",
+  },
+  {
+    src: "ourVideos/August-12-2026.mp4",
+    date: "August 12, 2026",
+  },
+  {
+    src: "ourVideos/August-15-2026.mp4",
+    date: "August 15, 2026",
+  },
+  {
+    src: "ourVideos/August-16-2026 (1).mp4",
+    date: "August 16, 2026 (1)",
+  },
+  {
+    src: "ourVideos/August-16-2026 (2).mp4",
+    date: "August 16, 2026 (2)",
+  },
+  {
+    src: "ourVideos/August-16-2026 (3).mp4",
+    date: "August 16, 2026 (3)",
+  },
+  {
+    src: "ourVideos/August-18-2026.mp4",
+    date: "August 18, 2026",
+  },
+  {
+    src: "ourVideos/August-20-2026.mp4",
+    date: "August 20, 2026",
+  },
+  {
+    src: "ourVideos/August-25-2026.mp4",
+    date: "August 25, 2026",
+  },
+  {
+    src: "ourVideos/August-26-2026.mp4",
+    date: "August 26, 2026",
+  },
+  {
+    src: "ourVideos/August-27-2026.mp4",
+    date: "August 27, 2026",
+  },
+  {
+    src: "ourVideos/August-29-2026 (1).mp4",
+    date: "August 29, 2026 (1)",
+  },
+  {
+    src: "ourVideos/August-29-2026 (2).mp4",
+    date: "August 29, 2026 (2)",
+  },
+  {
+    src: "ourVideos/August-29-2026 (3).mp4",
+    date: "August 29, 2026 (3)",
+  },
+  {
+    src: "ourVideos/August-31-2026.mp4",
+    date: "August 31, 2026",
+  },
+  {
+    src: "ourVideos/September-01-2026.mp4",
+    date: "September 01, 2026",
+  },
+  {
+    src: "ourVideos/September-04-2026.mp4",
+    date: "September 04, 2026",
+  },
+  {
+    src: "ourVideos/September-06-2026 (1).mp4",
+    date: "September 06, 2026 (1)",
+  },
+  {
+    src: "ourVideos/September-06-2026 (2).mp4",
+    date: "September 06, 2026 (2)",
+  },
+  {
+    src: "ourVideos/September-06-2026 (3).mp4",
+    date: "September 06, 2026 (3)",
+  },
+  {
+    src: "ourVideos/September-09-2026.mp4",
+    date: "September 09, 2026",
+  },
+  {
+    src: "ourVideos/September-18-2026.mp4",
+    date: "September 18, 2026",
+  },
+  {
+    src: "ourVideos/September-20-2026.mp4",
+    date: "September 20, 2026",
+  },
+  {
+    src: "ourVideos/September-29-2026.mp4",
+    date: "September 29, 2026",
+  },
+  {
+    src: "ourVideos/October-07-2026.mp4",
+    date: "October 07, 2026",
+  },
+  {
+    src: "ourVideos/October-10-2026 (1).mp4",
+    date: "October 10, 2026 (1)",
+  },
+  {
+    src: "ourVideos/October-10-2026 (2).mp4",
+    date: "October 10, 2026 (2)",
+  },
+  {
+    src: "ourVideos/October-17-2026.mp4",
+    date: "October 17, 2026",
+  },
+  {
+    src: "ourVideos/October-18-2026 (1).mp4",
+    date: "October 18, 2026 (1)",
+  },
+  {
+    src: "ourVideos/October-18-2026 (2).mp4",
+    date: "October 18, 2026 (2)",
+  },
+  {
+    src: "ourVideos/October-18-2026 (3).mp4",
+    date: "October 18, 2026 (3)",
+  },
+  {
+    src: "ourVideos/October-21-2026.mp4",
+    date: "October 21, 2026",
+  },
+  {
+    src: "ourVideos/October-23-2026.mp4",
+    date: "October 23, 2026",
+  },
+  {
+    src: "ourVideos/October-27-2026.mp4",
+    date: "October 27, 2026",
+  },
+  {
+    src: "ourVideos/October-30-2026 (1).mp4",
+    date: "October 30, 2026 (1)",
+  },
+  {
+    src: "ourVideos/October-30-2026 (2).mp4",
+    date: "October 30, 2026 (2)",
+  },
+  {
+    src: "ourVideos/October-30-2026 (3).mp4",
+    date: "October 30, 2026 (3)",
+  },
+  {
+    src: "ourVideos/October-31-2026 (1).mp4",
+    date: "October 31, 2026 (1)",
+  },
+  {
+    src: "ourVideos/October-31-2026 (2).mp4",
+    date: "October 31, 2026 (2)",
+  },
+  {
+    src: "ourVideos/November-01-2026.mp4",
+    date: "November 01, 2026",
+  },
+  {
+    src: "ourVideos/November-18-2026.mp4",
+    date: "November 18, 2026",
+  },
+  {
+    src: "ourVideos/November-22-2026.mp4",
+    date: "November 22, 2026",
+  },
+  {
+    src: "ourVideos/November-26-2026.mp4",
+    date: "November 26, 2026",
+  },
+  {
+    src: "ourVideos/November-30-2026 (1).mp4",
+    date: "November 30, 2026 (1)",
+  },
+  {
+    src: "ourVideos/November-30-2026 (2).mp4",
+    date: "November 30, 2026 (2)",
+  },
+  {
+    src: "ourVideos/December-06-2026.mp4",
+    date: "December 06, 2026",
+  },
+  {
+    src: "ourVideos/December-08-2026.mp4",
+    date: "December 08, 2026",
+  },
+
+  {
     src: "ourVideos/video-02.mp4",
     date: "December 6, 2026",
   },
