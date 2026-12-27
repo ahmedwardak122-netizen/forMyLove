@@ -1713,235 +1713,487 @@ const gallery = document.querySelector(".imgs-gallery");
 // Store your images here
 const galleryImageData = [
   {
-    src: "herGallery/img.jpg",
+    src: "herGallery/img (1).jpg",
     alt: "Beautiful Memory ❤️",
   },
   {
-    src: "herGallery/img-01.jpg",
+    src: "herGallery/img (2).jpg",
     alt: "Special Moment 💕",
   },
   {
-    src: "herGallery/img-02.jpg",
+    src: "herGallery/img (3).jpg",
     alt: "Our Memories 🥰",
   },
   {
-    src: "herGallery/img-03.jpg",
+    src: "herGallery/img (4).jpg",
     alt: "Forever Together ❤️",
   },
   {
-    src: "herGallery/img-04.jpg",
+    src: "herGallery/img (5).jpg",
     alt: "A Special Day 💖",
   },
   {
-    src: "herGallery/img-05.jpg",
+    src: "herGallery/img (6).jpg",
     alt: "A Special Day 💖",
   },
   {
-    src: "herGallery/img-06.jpg",
+    src: "herGallery/img (7).jpg",
     alt: "A Special Day 💖",
   },
   {
-    src: "herGallery/img-07.jpg",
+    src: "herGallery/img (8).jpg",
     alt: "A Special Day 💖",
   },
   {
-    src: "herGallery/img-08.jpg",
+    src: "herGallery/img (9).jpg",
     alt: "A Special Day 💖",
   },
   {
-    src: "herGallery/img-09.jpg",
+    src: "herGallery/img (10).jpg",
     alt: "A Special Day 💖",
   },
   {
-    src: "herGallery/img-10.jpg",
+    src: "herGallery/img (11).jpg",
     alt: "A Special Day 💖",
   },
   {
-    src: "herGallery/img-11.jpg",
+    src: "herGallery/img (12).jpg",
     alt: "A Special Day 💖",
   },
   {
-    src: "herGallery/img-12.jpg",
+    src: "herGallery/img (13).jpg",
     alt: "A Special Day 💖",
   },
   {
-    src: "herGallery/img-13.jpg",
+    src: "herGallery/img (14).jpg",
     alt: "A Special Day 💖",
   },
   {
-    src: "herGallery/img-14.jpg",
+    src: "herGallery/img (15).jpg",
     alt: "A Special Day 💖",
   },
   {
-    src: "herGallery/img-15.jpg",
+    src: "herGallery/img (16).jpg",
     alt: "A Special Day 💖",
   },
   {
-    src: "herGallery/img-16.jpg",
+    src: "herGallery/img (17).jpg",
     alt: "A Special Day 💖",
   },
   {
-    src: "herGallery/img-17.jpg",
+    src: "herGallery/img (18).jpg",
     alt: "A Special Day 💖",
   },
   {
-    src: "herGallery/img-18.jpg",
+    src: "herGallery/img (19).jpg",
     alt: "A Special Day 💖",
   },
   {
-    src: "herGallery/img-19.jpg",
+    src: "herGallery/img (20).jpg",
     alt: "A Special Day 💖",
   },
   {
-    src: "herGallery/img-20.jpg",
+    src: "herGallery/img (21).jpg",
     alt: "A Special Day 💖",
   },
   {
-    src: "herGallery/img-21.jpg",
+    src: "herGallery/img (22).jpg",
     alt: "A Special Day 💖",
   },
   {
-    src: "herGallery/img-22.jpg",
+    src: "herGallery/img (23).jpg",
     alt: "A Special Day 💖",
   },
   {
-    src: "herGallery/img-23.jpg",
+    src: "herGallery/img (24).jpg",
     alt: "A Special Day 💖",
   },
   {
-    src: "herGallery/img-24.jpg",
+    src: "herGallery/img (25).jpg",
     alt: "A Special Day 💖",
   },
   {
-    src: "herGallery/img-25.jpg",
+    src: "herGallery/img (26).jpg",
     alt: "A Special Day 💖",
   },
   {
-    src: "herGallery/img-26.jpg",
+    src: "herGallery/img (27).jpg",
     alt: "A Special Day 💖",
   },
   {
-    src: "herGallery/img-27.jpg",
+    src: "herGallery/img (28).jpg",
     alt: "A Special Day 💖",
   },
   {
-    src: "herGallery/img-28.jpg",
+    src: "herGallery/img (29).jpg",
     alt: "A Special Day 💖",
   },
   {
-    src: "herGallery/img-29.jpg",
+    src: "herGallery/img (30).jpg",
     alt: "A Special Day 💖",
   },
   {
-    src: "herGallery/img-30.jpg",
+    src: "herGallery/img (31).jpg",
     alt: "A Special Day 💖",
   },
   {
-    src: "herGallery/img-31.jpg",
+    src: "herGallery/img (32).jpg",
     alt: "A Special Day 💖",
   },
   {
-    src: "herGallery/img-32.jpg",
+    src: "herGallery/img (33).jpg",
     alt: "A Special Day 💖",
   },
   {
-    src: "herGallery/img-33.jpg",
+    src: "herGallery/img (34).jpg",
     alt: "A Special Day 💖",
   },
   {
-    src: "herGallery/img-34.jpg",
+    src: "herGallery/img (35).jpg",
     alt: "A Special Day 💖",
   },
   {
-    src: "herGallery/img-35.jpg",
+    src: "herGallery/img (36).jpg",
     alt: "A Special Day 💖",
   },
   {
-    src: "herGallery/img-36.jpg",
+    src: "herGallery/img (37).jpg",
     alt: "A Special Day 💖",
   },
   {
-    src: "herGallery/img-37.jpg",
+    src: "herGallery/img (38).jpg",
     alt: "A Special Day 💖",
   },
   {
-    src: "herGallery/img-38.jpg",
+    src: "herGallery/img (39).jpg",
     alt: "A Special Day 💖",
   },
   {
-    src: "herGallery/img-39.jpg",
+    src: "herGallery/img (40).jpg",
     alt: "A Special Day 💖",
   },
   {
-    src: "herGallery/img-40.jpg",
+    src: "herGallery/img (41).jpg",
     alt: "A Special Day 💖",
   },
   {
-    src: "herGallery/img-41.jpg",
+    src: "herGallery/img (42).jpg",
     alt: "A Special Day 💖",
   },
   {
-    src: "herGallery/img-42.jpg",
+    src: "herGallery/img (43).jpg",
     alt: "A Special Day 💖",
   },
   {
-    src: "herGallery/img-43.jpg",
+    src: "herGallery/img (44).jpg",
     alt: "A Special Day 💖",
   },
   {
-    src: "herGallery/img-44.jpg",
+    src: "herGallery/img (45).jpg",
     alt: "A Special Day 💖",
   },
   {
-    src: "herGallery/img-45.jpg",
+    src: "herGallery/img (46).jpg",
     alt: "A Special Day 💖",
   },
   {
-    src: "herGallery/img-46.jpg",
+    src: "herGallery/img (47).jpg",
     alt: "A Special Day 💖",
   },
   {
-    src: "herGallery/img-47.jpg",
+    src: "herGallery/img (48).jpg",
     alt: "A Special Day 💖",
   },
   {
-    src: "herGallery/img-48.jpg",
+    src: "herGallery/img (49).jpg",
     alt: "A Special Day 💖",
   },
   {
-    src: "herGallery/img-49.jpg",
+    src: "herGallery/img (50).jpg",
     alt: "A Special Day 💖",
   },
   {
-    src: "herGallery/img-50.jpg",
+    src: "herGallery/img (51).jpg",
     alt: "A Special Day 💖",
   },
   {
-    src: "herGallery/img-51.jpg",
+    src: "herGallery/img (52).jpg",
     alt: "A Special Day 💖",
   },
   {
-    src: "herGallery/img-52.jpg",
+    src: "herGallery/img (53).jpg",
     alt: "A Special Day 💖",
   },
   {
-    src: "herGallery/img-53.jpg",
+    src: "herGallery/img (54).jpg",
     alt: "A Special Day 💖",
   },
   {
-    src: "herGallery/img-54.jpg",
+    src: "herGallery/img (55).jpg",
     alt: "A Special Day 💖",
   },
   {
-    src: "herGallery/img-55.jpg",
+    src: "herGallery/img (56).jpg",
     alt: "A Special Day 💖",
   },
   {
-    src: "herGallery/img-56.jpg",
+    src: "herGallery/img (57).jpg",
     alt: "A Special Day 💖",
   },
   {
-    src: "herGallery/img-57.jpg",
+    src: "herGallery/img (58).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (59).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (60).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (61).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (62).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (63).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (64).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (65).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (66).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (67).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (68).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (69).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (70).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (71).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (72).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (73).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (74).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (75).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (76).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (77).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (78).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (79).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (80).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (81).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (82).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (83).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (84).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (85).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (86).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (87).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (88).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (89).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (90).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (91).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (92).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (93).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (94).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (95).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (96).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (97).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (98).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (99).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (100).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (101).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (102).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (103).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (104).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (105).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (106).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (107).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (108).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (109).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (110).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (111).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (112).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (113).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (114).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (115).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (116).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (117).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (118).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (119).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (120).jpg",
+    alt: "A Special Day 💖",
+  },
+  {
+    src: "herGallery/img (121).jpg",
     alt: "A Special Day 💖",
   },
 ];
